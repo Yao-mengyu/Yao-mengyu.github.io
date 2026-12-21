@@ -199,14 +199,14 @@ redirect_from:
 <h2 class="section-heading" id="honors-and-awards"><i class="fas fa-award section-heading__icon" aria-hidden="true"></i><span class="section-heading__copy"><span class="section-heading__label">Honors and Awards</span></span></h2>
 
 <ul class="honors-list">
-  <li><span>Merit Student</span><time datetime="2026-12">Dec 2026</time></li>
+  <li><span>Merit Student, Peking University</span><time datetime="2026-12">Dec 2026</time></li>
   <li><span>ByteDance Scholarship</span><time datetime="2026-12">Dec 2026</time></li>
-  <li><span>Outstanding Scientific Research Award</span><time datetime="2024-12">Dec 2024</time></li>
+  <li><span>Outstanding Scientific Research Award, Peking University</span><time datetime="2024-12">Dec 2024</time></li>
   <li><span>Canon Scholarship</span><time datetime="2024-12">Dec 2024</time></li>
-  <li><span>Outstanding Graduate</span><time datetime="2023-06">Jun 2023</time></li>
+  <li><span>Outstanding Graduate, Nanjing University</span><time datetime="2023-06">Jun 2023</time></li>
   <li><span>Special Scholarship for Basic Disciplines, Excellence Award</span><time datetime="2022-11">Nov 2022</time></li>
   <li><span>People's Scholarship</span><time datetime="2022-11">Nov 2022</time></li>
   <li><span>Special Scholarship for Basic Disciplines, Excellence Award</span><time datetime="2021-11">Nov 2021</time></li>
   <li><span>Top-notch Undergraduate Program Scholarship, First Prize</span><time datetime="2020-11">Nov 2020</time></li>
-  <li><span>Outstanding Student</span><time datetime="2020-11">Nov 2020</time></li>
+  <li><span>Outstanding Student, Nanjing University</span><time datetime="2020-11">Nov 2020</time></li>
 </ul>
