@@ -12,7 +12,7 @@ redirect_from:
 <section class="academic-intro" id="about-me" aria-labelledby="profile-name">
   <div class="academic-intro__copy">
     <h1 id="profile-name">Mengyu Yao</h1>
-    <p>I am a fourth-year Ph.D. student in Computer Science at <strong>Peking University</strong>, advised by Prof. Yao Guo. I am a member of the <a href="https://cs.pku.edu.cn/info/1166/1849.htm" target="_blank" rel="noopener noreferrer"><strong>Key Laboratory of High Confidence Software Technologies, Ministry of Education</strong></a> and expect to graduate in 2028. I am currently a visiting Ph.D. student at the <strong>University of Illinois Urbana-Champaign (UIUC)</strong>.</p>
+    <p>I am a fourth-year Ph.D. student in Computer Science at <strong>Peking University</strong>, advised by Prof. Yao Guo, and a member of the <a href="https://cs.pku.edu.cn/info/1166/1849.htm" target="_blank" rel="noopener noreferrer"><strong>Key Laboratory of High Confidence Software Technologies, Ministry of Education</strong></a>. I expect to graduate in 2028. Currently, I am a visiting Ph.D. student at the <strong>University of Illinois Urbana-Champaign (UIUC)</strong>.</p>
     <p>Before joining PKU, I received my B.S. in Computer Science and Technology from <strong>Nanjing University</strong> in 2023.</p>
     <p class="academic-intro__status"><strong>I am currently looking for internship and full-time opportunities</strong> in large language models, AI security, and AI systems. Feel free to <a href="mailto:{{ site.author.email }}">reach out</a>!</p>
     <nav class="academic-intro__links" aria-label="Contact and academic profiles">
