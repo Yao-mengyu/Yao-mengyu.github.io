@@ -18,7 +18,8 @@ redirect_from:
     <nav class="academic-intro__links" aria-label="Contact and academic profiles">
       <a href="mailto:{{ site.author.email }}">Email</a><span aria-hidden="true">|</span>
       <a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener noreferrer">GitHub</a><span aria-hidden="true">|</span>
-      <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+      <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a><span aria-hidden="true">|</span>
+      <a href="{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </nav>
   </div>
   <figure class="academic-intro__portrait">

@@ -22,7 +22,8 @@
   },
   "sameAs": [
     {{ site.author.googlescholar | jsonify }},
-    "https://github.com/{{ site.author.github }}"
+    "https://github.com/{{ site.author.github }}",
+    {{ site.author.linkedin | jsonify }}
   ]
 }
 </script>
