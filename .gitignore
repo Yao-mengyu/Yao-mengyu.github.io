@@ -13,3 +13,6 @@ images/profile.png
 /publication.*
 /mengyu_publication.pdf
 /resume.cls
+
+# Original full-size photo (cropped copy lives in images/)
+/photo.jpg

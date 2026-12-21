@@ -1,6 +1,6 @@
 # Site settings
 title                    : "Mengyu Yao"
-description              : "Ph.D. student at Peking University working on security and privacy in AI systems."
+description              : "Fourth-year Ph.D. student at Peking University working on security and privacy in AI systems."
 url                      : "https://yao-mengyu.github.io"
 baseurl                  : ""
 repository               : "Yao-mengyu/Yao-mengyu.github.io"
@@ -15,8 +15,8 @@ baidu_site_verification  :
 # Site author
 author:
   name          : "Mengyu Yao"
-  avatar        : "images/profile-2.png"
-  bio           : "Ph.D. Student in Computer Science"
+  avatar        : "images/photo.jpg"
+  bio           : "Fourth-year Ph.D. Student in Computer Science"
   location      : "Beijing, China"
   employer      : "Peking University"
   googlescholar : "https://scholar.google.com/citations?user=T6OjAX4AAAAJ"
