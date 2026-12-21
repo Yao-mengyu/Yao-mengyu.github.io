@@ -194,7 +194,7 @@ redirect_from:
     <span class="cv-entry__date">Sep 2019 – Jun 2023</span>
   </div>
   <p class="cv-entry__role">B.S. in Computer Science and Technology, Top-notch Undergraduate Program</p>
-  <p>GPA: 4.643 / 5.0 (Top 1%)</p>
+  <p>GPA: 4.64 / 5.0 (Top 1%)</p>
 </div>
 
 <h2 class="section-heading" id="honors-and-awards"><i class="fas fa-award section-heading__icon" aria-hidden="true"></i><span class="section-heading__copy"><span class="section-heading__label">Honors and Awards</span></span></h2>
