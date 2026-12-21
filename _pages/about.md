@@ -200,7 +200,7 @@ redirect_from:
 
 <ul class="honors-list">
   <li><span>Merit Student, Peking University</span><time datetime="2026-12">Dec 2026</time></li>
-  <li><span>ByteDance Scholarship</span><time datetime="2026-12">Dec 2026</time></li>
+  <li><span>ByteDance Scholarship, School of Computer Science, Peking University</span><time datetime="2026-12">Dec 2026</time></li>
   <li><span>Outstanding Scientific Research Award, Peking University</span><time datetime="2024-12">Dec 2024</time></li>
   <li><span>Canon Scholarship</span><time datetime="2024-12">Dec 2024</time></li>
   <li><span>Outstanding Graduate, Nanjing University</span><time datetime="2023-06">Jun 2023</time></li>
