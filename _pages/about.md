@@ -29,7 +29,7 @@ redirect_from:
 
 <h2 class="research-heading section-heading" id="research"><i class="fas fa-microscope section-heading__icon" aria-hidden="true"></i><span class="section-heading__copy"><span class="section-heading__label">Research</span> <span class="research-heading__scholar">[<a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</span></span></h2>
 
-<p class="research-intro">My research interests lie in <strong>large language models and AI systems</strong>, particularly retrieval-augmented generation, LLM routing, AI agents, and multimodal recommender systems, with a focus on making them trustworthy and reliable.</p>
+<p class="research-intro">My research interests lie in <strong>large language models and AI systems</strong>, particularly retrieval-augmented generation, LLM routing, AI agents, and multimodal recommender systems, with a focus on making them <strong>trustworthy and reliable</strong>.</p>
 
 <article class="publication">
   <a class="publication__media" href="https://arxiv.org/abs/2610.17431" target="_blank" rel="noopener noreferrer" aria-label="Open VeriRouter paper">
