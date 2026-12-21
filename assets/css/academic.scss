@@ -172,6 +172,14 @@
   margin: 0 0 .95rem;
 }
 
+.academic-home .academic-intro p.academic-intro__status {
+  margin: 1.1rem 0 0;
+  padding: .55rem .85rem;
+  background: var(--academic-hover-wash);
+  box-shadow: inset 3px 0 0 var(--academic-spark);
+  border-radius: 2px;
+}
+
 .academic-home .academic-intro__links {
   display: flex;
   flex-wrap: wrap;
