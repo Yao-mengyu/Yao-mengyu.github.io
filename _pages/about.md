@@ -199,6 +199,8 @@ redirect_from:
 <h2 class="section-heading" id="honors-and-awards"><i class="fas fa-award section-heading__icon" aria-hidden="true"></i><span class="section-heading__copy"><span class="section-heading__label">Honors and Awards</span></span></h2>
 
 <ul class="honors-list">
+  <li><span>Merit Student, Peking University</span><time datetime="2026-12">Dec 2026</time></li>
+  <li><span>ByteDance Scholarship, School of Computer Science, Peking University</span><time datetime="2026-12">Dec 2026</time></li>
   <li><span>Peking University Outstanding Scientific Research Award</span><time datetime="2024-12">Dec 2024</time></li>
   <li><span>Canon Scholarship</span><time datetime="2024-12">Dec 2024</time></li>
   <li><span>Outstanding Graduate of Nanjing University</span><time datetime="2023-06">Jun 2023</time></li>
