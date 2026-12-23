@@ -12,6 +12,7 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": {{ site.author.name | jsonify }},
+  "alternateName": "姚梦雨",
   "url": {{ site.url | jsonify }},
   "image": {{ '/images/photo.jpg' | absolute_url | jsonify }},
   "email": {{ site.author.email | prepend: 'mailto:' | jsonify }},
